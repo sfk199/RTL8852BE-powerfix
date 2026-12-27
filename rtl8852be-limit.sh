@@ -4,7 +4,7 @@
 # Well... thats it ;-;
 # According to my totally scientific testing, having one antenna is much more stable than having two, so keeping it as that
 
-# 0 means auto, 1 means A, 2 means B, 3 means both are active
+# 0 means none, 1 means A, 2 means B, 3 means both are active
 ANTENNA=1
 # Power limit in dBm
 POWER_LIMIT=10
