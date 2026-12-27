@@ -1,0 +1,13 @@
+[Unit]
+Description=Limit RTL8852BE so that it doesn't crash due to power issues
+Wants=network-pre.target # Fix card as early as possible
+Before=network-pre.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/rtl8852be-limit.sh
+
+[Install]
+WantedBy=multi-user.target
+
+
